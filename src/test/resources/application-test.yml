@@ -1,0 +1,22 @@
+app:
+  admin:
+    seed-enabled: false
+  scheduling:
+    enabled: false
+  jwt:
+    secret: test-secret-key-must-be-at-least-32-bytes
+    access-token-minutes: 30
+    refresh-token-days: 1
+  cors:
+    allowed-origins: http://localhost:5173
+  storage:
+    location: ${java.io.tmpdir}/apptware-auction-test-uploads
+
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: validate
+logging:
+  level:
+    com.apptware.auction: INFO
+    org.testcontainers: INFO
